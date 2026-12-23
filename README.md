@@ -1,1 +1,1 @@
-Criei este site para ajudar minha vó a vender seus geladinhos,
+Criei este site para ajudar minha vó a vender seus geladinhos
