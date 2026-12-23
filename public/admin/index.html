@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Painel | Frutê Geladinhos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/comum/base.css"><link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<form id="login" class="login pilha" hidden novalidate>
+  <h1>Painel Frutê</h1>
+  <label>Usuário<input name="usuario" autocomplete="username"></label>
+  <label>Senha<input name="senha" type="password" autocomplete="current-password"></label>
+  <p class="erro" role="alert"></p>
+  <button class="botao">Entrar</button>
+  <a href="/">Voltar para a loja</a>
+</form>
+<div id="painel" hidden>
+  <aside>
+    <b class="logo">Painel Frutê</b>
+    <nav id="menu"></nav>
+    <div class="rodape"><a href="/" target="_blank">Ver loja</a><button id="sair">Sair</button></div>
+  </aside>
+  <main id="tela"></main>
+</div>
+<dialog id="editor"></dialog>
+<div id="aviso" role="status"></div>
+<script src="/comum/util.js"></script><script src="/admin/admin.js"></script>
+</body></html>

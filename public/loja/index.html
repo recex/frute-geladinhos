@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frutê Geladinhos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/comum/base.css"><link rel="stylesheet" href="/loja/loja.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#inicio" id="marca">Frutê Geladinhos</a>
+  <nav class="fila"><a href="#sabores">Sabores</a><a href="#info">Entrega</a>
+  <button class="botao pequeno" id="abrir-carrinho">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    Carrinho <b id="contador">0</b></button></nav>
+</header>
+
+<section class="capa" id="inicio">
+  <div class="capa-texto">
+    <p id="status" class="status"></p>
+    <h1 id="slogan">Fruta de verdade, geladinha até o último gole.</h1>
+    <p id="sobre"></p>
+    <a class="botao amarelo" href="#sabores">Escolher sabores</a>
+  </div>
+  <div class="varal" id="varal" aria-hidden="true"></div>
+</section>
+
+<main id="sabores">
+  <h2>Sabores</h2>
+  <input type="search" id="busca" placeholder="Buscar sabor" aria-label="Buscar sabor">
+  <div class="fila" id="categorias"></div>
+  <div class="grade" id="grade"><p>Carregando sabores…</p></div>
+</main>
+
+<footer id="info"></footer>
+
+<dialog id="carrinho" aria-label="Carrinho">
+  <div class="cab"><h2>Seu carrinho</h2><button class="botao claro pequeno" id="fechar">Fechar</button></div>
+  <div id="itens" class="pilha"></div>
+  <form id="pedido" class="pilha" novalidate>
+    <label>Seu nome<input name="cliente" maxlength="80" autocomplete="name"></label>
+    <label>Telefone com DDD<input name="telefone" type="tel" maxlength="25" autocomplete="tel"></label>
+    <label>Como quer receber<select name="tipo" id="tipo"></select></label>
+    <label id="campo-endereco">Endereço completo<textarea name="endereco" rows="2" maxlength="200" autocomplete="street-address"></textarea></label>
+    <label>Pagamento<select name="pagamento"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select></label>
+    <label>Observações<input name="obs" maxlength="300" placeholder="Troco, ponto de referência…"></label>
+    <div id="totais"></div>
+    <p class="erro" id="erro" role="alert"></p>
+    <button class="botao" id="finalizar">Finalizar pedido</button>
+  </form>
+  <div id="sucesso" class="pilha" hidden></div>
+</dialog>
+<div id="aviso" role="status"></div>
+<script src="/comum/util.js"></script><script src="/loja/loja.js"></script>
+</body></html>

@@ -1,0 +1,34 @@
+.login{max-width:360px;margin:10vh auto;background:var(--cartao);padding:28px;border-radius:18px}
+.login a,td a,.cartao a{color:var(--morango);font-weight:600}
+#painel{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+aside{background:var(--uva);color:#fff;padding:20px 12px;display:flex;flex-direction:column;gap:20px;position:sticky;top:0;height:100vh}
+.logo{font:800 1.25rem 'Bricolage Grotesque',system-ui,sans-serif;padding:0 10px}
+#menu{display:grid;gap:4px}
+aside button,aside a{background:none;border:0;color:#fff;text-align:left;padding:10px;border-radius:8px;cursor:pointer;text-decoration:none;font-weight:600;display:flex;gap:10px;align-items:center}
+#menu button[aria-current=page]{background:#ffc531;color:#32143f}
+.rodape{margin-top:auto;display:grid}
+#tela{padding:24px;min-width:0;display:grid;gap:18px;align-content:start}
+.cab{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.cartao{background:var(--cartao);border-radius:14px;padding:18px;border:1px solid var(--linha);overflow-wrap:anywhere}
+.numeros b{display:block;font:800 1.9rem 'Bricolage Grotesque',system-ui,sans-serif}
+.barra{display:grid;grid-template-columns:minmax(80px,160px) 1fr 50px;gap:10px;align-items:center;margin-top:10px}
+.barra i{height:12px;border-radius:6px;background:var(--morango)}
+.lista{display:grid;gap:10px}
+.sab{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center}
+.mini{width:56px;height:56px;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:var(--fundo)}
+.mini img{width:100%;height:100%;object-fit:cover}.mini svg{height:50px}
+.pedido{display:grid;gap:8px}.pedido select{width:auto}
+.pedido.aguardando{border-left:6px solid var(--maracuja)}
+.colunas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.dia{display:grid;grid-template-columns:110px 1fr 1fr;gap:8px;align-items:center}
+dialog{margin:auto;width:min(520px,94vw);max-height:92vh;border:0;border-radius:18px;padding:22px;background:var(--fundo);color:var(--tinta)}
+dialog::backdrop{background:#1b0f23aa}
+#previa{max-width:140px;max-height:140px;border-radius:12px}
+@media (max-width:760px){
+#painel{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+aside{height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px;padding:10px;z-index:5}
+#menu{order:3;width:100%;min-width:0;display:flex;overflow-x:auto}
+.rodape{margin:0 0 0 auto;display:flex}
+#tela{padding:16px}
+.sab{grid-template-columns:56px 1fr}.sab .fila{grid-column:1/-1}}

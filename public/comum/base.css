@@ -1,0 +1,30 @@
+:root{color-scheme:light;--fundo:#eef7f8;--cartao:#fff;--tinta:#32143f;--suave:#6d5a77;--linha:#d8e7ea;
+--morango:#d6244a;--maracuja:#ffc531;--limao:#1f7a47;--uva:#4b1f5e;--botao-texto:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--fundo:#1b0f23;--cartao:#2a1935;--tinta:#f7eefb;
+--suave:#bda9c9;--linha:#443052;--morango:#ff5d7c;--limao:#5fd190;--uva:#3a1749;--botao-texto:#26081a}}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--fundo);color:var(--tinta);font:16px/1.5 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,system-ui,sans-serif;line-height:1.1}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{width:100%;background:var(--cartao);border:1.5px solid var(--linha);border-radius:10px;padding:10px 12px}
+input[type=checkbox],input[type=radio]{width:18px;height:18px;accent-color:var(--morango);flex:none}
+input[type=color]{height:44px;padding:4px}
+label{display:grid;gap:4px;font-weight:600;font-size:.92rem}
+label.linha{display:flex;align-items:center;gap:8px}
+:focus-visible{outline:3px solid var(--maracuja);outline-offset:2px}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;
+background:var(--morango);color:var(--botao-texto);font-weight:700;padding:11px 20px;cursor:pointer;text-decoration:none;
+transition:transform .15s,filter .15s}
+.botao:hover{filter:brightness(1.08)}.botao:active{transform:scale(.96)}
+.botao:disabled{opacity:.45;cursor:not-allowed}
+.botao.claro{background:transparent;color:var(--tinta);border:1.5px solid var(--linha)}
+.botao.pequeno{padding:6px 13px;font-size:.88rem}
+.pilha{display:grid;gap:14px}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.erro{color:var(--morango);font-weight:600}
+svg{flex:none}
+#aviso{position:fixed;left:50%;bottom:20px;translate:-50% 0;background:var(--tinta);color:var(--fundo);
+padding:11px 18px;border-radius:12px;z-index:50;width:max-content;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
+#aviso.ver{opacity:1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
